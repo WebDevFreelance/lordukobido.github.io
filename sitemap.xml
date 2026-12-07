@@ -7,25 +7,9 @@
   <!-- Page principale -->
   <url>
     <loc>https://lordukobido.fr/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-  </url>
-
-  <!-- CGU -->
-  <url>
-    <loc>https://lordukobido.fr/cgu.html</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-
-  <!-- Mentions légales -->
-  <url>
-    <loc>https://lordukobido.fr/cname.html</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
   </url>
 
 </urlset>
