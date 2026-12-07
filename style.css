@@ -1229,3 +1229,7 @@ a  { color: inherit; text-decoration: none; }
   }
   #tarifs::after { display: none; }
 }
+
+/* Liens légaux du pied de page */
+.footer__legal { order: 5; font-size: 0.8rem; opacity: 0.8; margin: 0; width: 100%; text-align: center; }
+.footer__legal a { text-decoration: underline; text-underline-offset: 3px; }
